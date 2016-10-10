@@ -68,7 +68,9 @@ public class TryCatch
 
 โปรแกรมจะค้างและปรากฏข้อความต่อไปนี้บนหน้าจอ
 ```
-Unhandled Exception: System.NullReferenceException: Object reference not set to an instance of an object. at TryCatch.Main(String[] args) in…..Program.cs:line 7
+Unhandled Exception: System.NullReferenceException: 
+Object reference not set to an instance of an object. 
+at TryCatch.Main(String[] args) in…..Program.cs:line 7
 ```
 เนื่องจากมีการส่งค่าที่เป็น ```null``` ให้กับตัวแปร i2 จึงเกิด error ดังกล่าวขึ้นในขณะ run time ซึ่งจะเห็นว่า เราสามารถรันโปรแกรมนี้ได้ เนื่องจาก compiler ตรวจไม่พบข้อผิดพลาดในขณะคอมไพล์
 
@@ -246,6 +248,7 @@ public class ExceptionLearning
 ##1.2.	การเปลี่ยนทิศทางแบบมีเงื่อนไข (Conditional Branching)
 
 ###1.2.1.	คำสั่ง ```if```
+
 คำสั่ง ```if``` เป็นคำสั่งที่ใช้เปลี่ยนทิศทางการทำงานของโปรแกรมตามเงื่อนไข โดยค่าที่นำมาเป็นเงื่อนไขในการตัดสินใจ จะต้องมีชนิดเป็น boolean (ซึ่งมีค่าเป็น ```true``` หรือ ```false```) เท่านั้น
 
 **รูปแบบของคำสั่ง ```if```**
@@ -299,6 +302,7 @@ execute next line
 ###การทดลอง
 
 ให้เขียนโปรแกรมสุ่มตัวเลข (จากใบงานที่ 7) แล้วใช้คำสั่ง ```if``` อย่างเดียวเท่านั้น โดยมีเงื่อนไขต่อไปนี้
+
 1.	ถ้าค่าที่ผู้ใช้ป้อน มากกว่า ค่าที่สุ่มมาได้ ให้พิมพ์ ```“Too Hight, You loss!!”``` ออกทางหน้าจอ
 2.	ถ้าค่าที่ผู้ใช้ป้อน น้อยกว่า ค่าที่สุ่มมาได้ ให้พิมพ์ ```“Too Low, You loss!!”```ออกทางหน้าจอ
 3.	ถ้าค่าที่ผู้ใช้ป้อน เท่ากับ ค่าที่สุ่มมาได้ ให้พิมพ์ ```“Okay, You win!!”``` ออกทางหน้าจอ
@@ -348,6 +352,7 @@ this line is always execute
 **การทดลอง**
 
 ให้เขียนโปรแกรมสุ่มตัวเลข (จากใบงานที่ 7) แล้วใช้คำสั่ง ```if…else``` โดยมีเงื่อนไขต่อไปนี้
+
 1. ถ้าค่าที่ผู้ใช้ป้อน เท่ากับ ค่าที่สุ่มมาได้ ให้พิมพ์ ```“Hooray, You win!!”``` ออกทางหน้าจอ มิฉะนั้นให้พิมพ์คำว่า ```“Sorry, You loss!!”```
 
 ###1.2.3.	คำสั่ง ```if``` ซ้อนกัน (nested if)
@@ -393,6 +398,7 @@ a = 10 and b = 20
 **ข้อสังเกตุ** คำสั่ง nested if เปรียบเทียบได้กับการ AND กันของเงื่อนไขในระดับต่างๆ 
 
 ###1.2.4.	คำสั่ง ```if…else…if```
+
 ในบางกรณีที่มีการตัดสินใจในหลายทางเลือก เราอาจใช้คำสั่ง ```if…else…if``` เรียงต่อกันไปเรื่อยๆ ตัวอย่างเช่นโปรแกรมการตัดเกรดที่มีหลายระดับ เป็นต้น
 
 **ตัวอย่าง** การใช้งานคำสั่ง ```if…else…if```
@@ -440,7 +446,9 @@ Grade C
 0-49|	F
 
 3. รูปแบบการพิมพ์คือ score: [sss] grade: [gg] เมื่อ sss คือคะแนน และ gg คือ เกรดที่ได้
+
 ###1.2.5. คำสั่ง ```switch```
+
 ในกรณีที่มีทางเลือกในการตัดสินใจเป็นจำนวนมาก ไม่เป็นการสะดวกที่จะเขียนเป็นโปรแกรมยาวๆ เช่นในกรณีของคำสั่ง if…else…if ภาษา C# มีคำสั่งตัดสินใจเลือกทิศทางของโปรแกรมแบบหลายทางเลือกให้ใช้คือคำสั่ง switch ซึ่งรูปแบบการใช้งาน ดังนี้
 
 **รูปแบบของคำสั่ง ```switch```**
@@ -453,8 +461,9 @@ Grade C
         [default : <statement>]
     } 
 ```
-ในภาษา C# นั้น ยอมให้นิพจน (constant-expression) เป็นแบบจํานวนเต็ม(integer)  แบบอักขระ(char) และ แบบขอความ(string) 
+ในภาษา C# นั้น ยอมให้นิพจน์ (constant-expression) เป็นแบบจํานวนเต็ม(integer)  แบบอักขระ(char) และ แบบข้อความ(string) 
 ตัวอย่าง การใช้คำสั่ง switch 
+
 ```cs
 using System;
 using System.IO;
@@ -502,7 +511,7 @@ Good
 Input day name : sun
 sun is Sunday, color Red
 ```
-1.	ตารางกำหนดชื่อและสีประจำวัน
+**ตารางกำหนดชื่อและสีประจำวัน**
 
 Input ที่รับได้	|ชื่อวัน|	สี
 ---|:---:|:---:
@@ -516,50 +525,31 @@ sat|	Saturday	|Purple
 อื่นๆ|	 ---|	---
 
 
-Reference
-	เนื้อหาในส่วนนี้เป็นอ้างอิงสำหรับการเขียนโปรแกรม
-Exceptions
-Exception	Condition
-ArgumentException
-A non-null argument that is passed to a method is invalid. 
-ArgumentNullException
-An argument that is passed to a method is null. 
-ArgumentOutOfRangeException
-An argument is outside the range of valid values. 
-DirectoryNotFoundException
-Part of a directory path is not valid. 
-DivideByZeroException
-The denominator in an integer or Decimal division operation is zero. 
-DriveNotFoundException
-A drive is unavailable or does not exist. 
-FileNotFoundException
-A file does not exist. 
-FormatException
-A value is not in an appropriate format to be converted from a string by a conversion method such as Parse. 
-IndexOutOfRangeException
-An index is outside the bounds of an array or collection. 
-InvalidOperationException
-A method call is invalid in an object's current state. 
-KeyNotFoundException
-The specified key for accessing a member in a collection cannot be found. 
-NotImplementedException
-A method or operation is not implemented. 
-NotSupportedException
-A method or operation is not supported. 
-ObjectDisposedException
-An operation is performed on an object that has been disposed. 
-OverflowException
-An arithmetic, casting, or conversion operation results in an overflow. 
-PathTooLongException
-A path or file name exceeds the maximum system-defined length. 
-PlatformNotSupportedException
-The operation is not supported on the current platform. 
-RankException
-An array with the wrong number of dimensions is passed to a method. 
-TimeoutException
-The time interval allotted to an operation has expired. 
-UriFormatException
-An invalid Uniform Resource Identifier (URI) is used. 
+##Reference
+เนื้อหาในส่วนนี้เป็นอ้างอิงสำหรับการเขียนโปรแกรม
 
+###Exceptions
 
-ตอนต่อไป..........  ใบงานที่ 9 เรื่องการเขียนโปรแกรมแบบวนลูป  
+Exception | Condition
+-----|-------
+ArgumentException| A non-null argument that is passed to a method is invalid. 
+ArgumentNullException |An argument that is passed to a method is null. 
+ArgumentOutOfRangeException|An argument is outside the range of valid values. 
+DirectoryNotFoundException|Part of a directory path is not valid. 
+DivideByZeroException|The denominator in an integer or Decimal division operation is zero. 
+DriveNotFoundException|A drive is unavailable or does not exist. 
+FileNotFoundException|A file does not exist. 
+FormatException|A value is not in an appropriate format to be converted from a string by a conversion method such as Parse. 
+IndexOutOfRangeException|An index is outside the bounds of an array or collection. 
+InvalidOperationException|A method call is invalid in an object's current state. 
+KeyNotFoundException|The specified key for accessing a member in a collection cannot be found. 
+NotImplementedException|A method or operation is not implemented. 
+NotSupportedException|A method or operation is not supported. 
+ObjectDisposedException|An operation is performed on an object that has been disposed. 
+OverflowException|An arithmetic, casting, or conversion operation results in an overflow. 
+PathTooLongException|A path or file name exceeds the maximum system-defined length. 
+PlatformNotSupportedException|The operation is not supported on the current platform. 
+RankException|An array with the wrong number of dimensions is passed to a method. 
+TimeoutException|The time interval allotted to an operation has expired. 
+UriFormatException|An invalid Uniform Resource Identifier (URI) is used. 
+
