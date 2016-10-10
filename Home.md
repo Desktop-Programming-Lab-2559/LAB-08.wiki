@@ -10,26 +10,26 @@
 คำสั่ง goto ใช้เพื่อกระโดดไปทำงานยังตำแหน่งที่ต้องการ 
 **ตัวอย่าง** โปรแกรมที่ใช้คำสั่ง goto
 ```csharp
-using System;
-public class GotoTest
-{
-    static void Main(string[] args)
-    {
-        Console.WriteLine("Line 1");
-        Console.WriteLine("Line 2");
-        Console.WriteLine("Line 3");
-        line4:
-        Console.WriteLine("Line 4");
-        Console.WriteLine("Line 5");
-        Console.WriteLine("Line 6");
-        goto line10;
-        Console.WriteLine("Line 7");
-        Console.WriteLine("Line 8");
-        Console.WriteLine("Line 9");
-        line10:
-        Console.WriteLine("Line 10");
-    }
-}
+1 using System;
+2 public class GotoTest
+3 {
+4      static void Main(string[] args)
+5      {
+6         Console.WriteLine("Line 1");
+7         Console.WriteLine("Line 2");
+8         Console.WriteLine("Line 3");
+9         line4:
+10        Console.WriteLine("Line 4");
+11        Console.WriteLine("Line 5");
+12        Console.WriteLine("Line 6");
+13        goto line10;
+14        Console.WriteLine("Line 7");
+15        Console.WriteLine("Line 8");
+16        Console.WriteLine("Line 9");
+17        line10:
+18        Console.WriteLine("Line 10");
+19    }
+20 }
 ```
 ผลที่ได้
 ```
